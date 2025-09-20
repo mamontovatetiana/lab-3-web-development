@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Головна — Лабораторна 3</title>
+  <meta name="description" content="Лабораторна 3: CSS — адаптивність, форми, валідація, Flex/Grid">
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body class="theme-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">Навчальний сайт</a></h1>
+      <nav class="site-nav" aria-label="Головне меню">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html" class="active">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="site-main container">
+
+<section class="hero grid-2">
+  <div>
+    <h2 class="hero__title">Адаптивний сайт на чистому CSS</h2>
+    <p class="lead">У цій роботі застосовано медіазапити, Flexbox і Grid, модульні стилі, а також базову валідацію форм на клієнті.</p>
+    <a class="btn btn-primary" href="about.html">Дізнатись більше</a>
+  </div>
+  <div class="hero__media">
+    <img src="img/placeholder-1.jpg" alt="Демонстраційне зображення" width="640" height="360">
+  </div>
+</section>
+
+<section class="cards">
+  <h2 class="section-title">Можливості</h2>
+  <ul class="card-grid">
+    <li class="card">
+      <h3>Медіазапити</h3>
+      <p>Оптимальний вигляд на мобільних, планшетах і десктопах.</p>
+    </li>
+    <li class="card">
+      <h3>Flex & Grid</h3>
+      <p>Складні макети без хаосу в коді.</p>
+    </li>
+    <li class="card">
+      <h3>Стилізовані форми</h3>
+      <p>Зручні поля вводу + валідація.</p>
+    </li>
+  </ul>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Навчальний проєкт. Лабораторна 3.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

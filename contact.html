@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Контакти — Лабораторна 3</title>
+  <meta name="description" content="Лабораторна 3: CSS — адаптивність, форми, валідація, Flex/Grid">
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body class="theme-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">Навчальний сайт</a></h1>
+      <nav class="site-nav" aria-label="Головне меню">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html" class="active">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="site-main container">
+
+<section>
+  <h2>Звʼязатися з нами</h2>
+  <form id="contactForm" class="form card" novalidate>
+    <div class="form-row">
+      <label for="name">Імʼя <span aria-hidden="true">*</span></label>
+      <input id="name" name="name" type="text" placeholder="Ваше імʼя" required minlength="2" />
+      <small class="error" id="nameError"></small>
+    </div>
+    <div class="form-row">
+      <label for="email">E-mail <span aria-hidden="true">*</span></label>
+      <input id="email" name="email" type="email" placeholder="name@example.com" required />
+      <small class="error" id="emailError"></small>
+    </div>
+    <div class="form-row">
+      <label for="topic">Тема</label>
+      <select id="topic" name="topic">
+        <option value="question">Питання</option>
+        <option value="proposal">Пропозиція</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <label for="message">Повідомлення</label>
+      <textarea id="message" name="message" rows="5" placeholder="Ваш текст..." maxlength="1000"></textarea>
+      <small class="hint">До 1000 символів</small>
+    </div>
+    <div class="form-actions">
+      <button type="submit" class="btn btn-primary">Надіслати</button>
+      <button type="reset" class="btn">Очистити</button>
+    </div>
+  </form>
+  <p class="muted">Або напишіть нам: <a href="mailto:team@example.com">team@example.com</a></p>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Навчальний проєкт. Лабораторна 3.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

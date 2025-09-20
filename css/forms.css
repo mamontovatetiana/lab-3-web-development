@@ -1,0 +1,6 @@
+
+.form{max-width:620px;margin-top:.5rem}.form-row{display:grid;gap:.35rem;margin-bottom:.9rem}
+input,select,textarea{padding:.6rem .7rem;border:1px solid var(--border);border-radius:.6rem;background:transparent;color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--primary);border-color:var(--primary)}
+.hint{font-size:.85rem;color:var(--muted)}.error{color:#b91c1c;font-size:.85rem;height:1em}
+.form-actions{display:flex;gap:.5rem;flex-wrap:wrap}

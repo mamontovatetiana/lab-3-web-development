@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Про нас — Лабораторна 3</title>
+  <meta name="description" content="Лабораторна 3: CSS — адаптивність, форми, валідація, Flex/Grid">
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body class="theme-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">Навчальний сайт</a></h1>
+      <nav class="site-nav" aria-label="Головне меню">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="index.html" class="active">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contact.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="site-main container">
+
+<section class="prose">
+  <h2>Про лабораторну 3</h2>
+  <p>Стилі розділені на логічні модулі й підключені через <code>@import</code> у спільний <code>main.css</code>. Макет побудовано на Flexbox і CSS Grid, додано медіазапити для адаптивності.</p>
+  <div class="grid-3">
+    <div class="card">Легка тема/темна тема (через CSS змінні)</div>
+    <div class="card">Компоненти: кнопки, картки, меню</div>
+    <div class="card">Ютиліти: відступи, обмеження ширини</div>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Навчальний проєкт. Лабораторна 3.</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+
+.site-header{border-bottom:1px solid var(--border);background:var(--card)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo a{font-weight:700;font-size:1.25rem;color:var(--text);text-decoration:none}
+.site-nav{position:relative}.nav-toggle{display:none;background:none;border:1px solid var(--border);padding:.4rem .6rem;border-radius:.5rem}
+.menu{list-style:none;display:flex;gap:1rem;padding:0;margin:0}
+.menu a{padding:.4rem .6rem;border-radius:.5rem}.menu a.active,.menu a:focus,.menu a:hover{background:var(--border)}
+.site-main{padding:1rem 0;display:grid;gap:2rem}
+.site-footer{border-top:1px solid var(--border);background:var(--card);padding:1rem 0;margin-top:2rem}
+.grid-2{display:grid;grid-template-columns:1.2fr 1fr;gap:1.5rem;align-items:center}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:1rem;padding:1rem}
+.hero__title{margin:.25rem 0 .5rem}.hero__media{aspect-ratio:16/9}
